@@ -1,0 +1,115 @@
+body {
+    background: #eeeeee;
+}
+
+h1 {
+    color: #b00000;
+}
+
+.topbar {
+    color: rgb(255, 0, 0);
+    padding: rgb(255, 0, 0)x;
+}
+
+.brand {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.brand-icon {
+    display: none;
+}
+
+.auth-body {
+    background: #eeeeee;
+}
+
+.auth-card {
+    background: white;
+    width: 350px;
+}
+
+.logo {
+    display: none;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    background: #b00000;
+    color: white;
+    padding: 9px 15px;
+    margin-top: 10px;
+}
+
+.primary-link {
+    background: #b00000;
+    color: white;
+    padding: 9px 15px;
+    margin-top: 10px;
+}
+
+.alert {
+    background: #ffcccc;
+    color: #800000;
+}
+
+.success {
+    background: #ccffcc;
+}
+
+.search-card input {
+    width: 300px;
+}
+
+.search-card a {
+    margin-left: 10px;
+}
+
+table {
+    width: 100%;
+    background: white;
+}
+
+th {
+    padding: 8px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #ddd;
+}
+
+.done {
+    color: green;
+}
